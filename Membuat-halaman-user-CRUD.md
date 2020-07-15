@@ -342,7 +342,7 @@ Kemudian kita Kembali ke controller user untuk membuat fungsi edit dan hapus dat
 
 Ketika tombol edit di klik pada halaman user maka akan mengarah ke halaman edit user dengan membawa parameter id, kemudian setelah data di update akan redirect kembali ke halaman user untuk menampilkan data.
 ***
-                                                                               Alogaritma
+                                                               Alogaritma
 ***
 <br><br>
 Berikut tampilan dan alur kerja dari kodingan diatas. Yang pertama ialah, melakukan Login terlebih dahulu:
@@ -380,6 +380,6 @@ Menampilkan halaman edit data ketika tombol edit di klik dan melakukan edit data
 
 ***
 
-                                                       Sekian dan terima kasih telah membaca sampai akhir ! ^^
+                                               Sekian dan terima kasih telah membaca sampai akhir ! ^^
 
 ***
